@@ -463,3 +463,17 @@ body .service-detail .art-source {
   .section-heading { gap: 4px 12px; }
   .section-heading h2 { min-width: 0; overflow-wrap: anywhere; }
 }
+
+.footer .contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .5rem 1.5rem;
+  margin-top: .5rem;
+}
+@media (max-width: 600px) {
+  .footer .contact-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

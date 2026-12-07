@@ -480,3 +480,5 @@ body .service-detail .art-source {
 
 .footer .contact-links > .coffee-chat { color: #326455; }
 [data-theme="dark"] .footer .contact-links > .coffee-chat { color: #a3cdb9; }
+
+.footer .coffee-chat svg { vertical-align: -.2em; margin-inline-end: .45em; }

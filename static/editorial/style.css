@@ -477,3 +477,6 @@ body .service-detail .art-source {
     align-items: flex-start;
   }
 }
+
+.footer .contact-links > .coffee-chat { color: #326455; }
+[data-theme="dark"] .footer .contact-links > .coffee-chat { color: #a3cdb9; }

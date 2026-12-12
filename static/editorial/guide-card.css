@@ -1,24 +1,30 @@
-.phd-guide-card{scroll-margin-top:6rem;margin:2rem 0}.phd-guide-card a{display:flex;align-items:center;gap:clamp(1rem,4vw,2.4rem);padding:clamp(1rem,3vw,2rem);border:1px solid transparent;border-radius:12px;color:inherit;text-decoration:none}.phd-guide-card img{width:clamp(70px,15vw,125px);height:auto;box-shadow:0 3px 12px #523d431c}.phd-guide-card h2{margin:0 0 .4rem}.phd-guide-card p{margin:.25rem 0}.phd-guide-card .more{color:inherit;text-decoration:underline;text-underline-offset:.18em;font-size:.9rem}.phd-guide-card a:is(:hover,:focus-visible){border-color:#748665}
+.phd-guide-card{scroll-margin-top:6rem;margin:2rem 0}.phd-guide-card .guide-panel{display:flex;align-items:center;gap:clamp(1rem,2.6vw,1.65rem);padding:clamp(1rem,3vw,2rem);border:1px solid transparent;border-radius:12px;color:inherit;text-decoration:none}.phd-guide-card img{width:clamp(70px,15vw,125px);height:auto;box-shadow:0 3px 12px #523d431c}.phd-guide-card h2{margin:0 0 .4rem}.phd-guide-card p{margin:.25rem 0}.phd-guide-card a.more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: .45rem .85rem;
+  border: 1px solid currentColor;
+  border-radius: 5px;
+  color: var(--banner-ink);
+  font: 400 .86rem/1.4 ui-monospace, Menlo, monospace;
+  text-decoration: none;
+  background: transparent;
+}
+.phd-guide-card a.more:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.phd-guide-card a.more:active { transform: translateY(1px); }
 .intro .guide-bio-link {
 
-  --sprig-width: clamp(3rem, 9vw, 6rem);
+
   position: relative;
   box-sizing: border-box;
   margin: 1rem 0 0;
-  padding: .85rem calc(var(--sprig-width) + .65rem) .85rem 1rem;
+  padding: .85rem 1.15rem;
   background: var(--banner-paper);
   color: var(--banner-ink);
   font-size: .96em;
   line-height: 1.55;
   overflow: hidden;
-}
-.guide-bio-link::after {
-  content: "";
-  position: absolute;
-  inset: 0 0 0 auto;
-  width: var(--sprig-width);
-  pointer-events: none;
-  background: url("/editorial/olive-sprig.svg") right bottom / contain no-repeat;
 }
 .intro .guide-bio-link strong { color: inherit; font-weight: 700; }
 .intro .guide-bio-link a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
@@ -27,12 +33,21 @@
   --banner-ink: #f1f3df;
 }
 
-:root { --banner-paper: #dbe4ca; --banner-ink: #253e31; }
-.intro .guide-bio-link, .phd-guide-card > a {
+:root { --banner-paper: #edf3ed; --banner-ink: #294b3e; }
+.intro .guide-bio-link, .phd-guide-card .guide-panel {
   background-color: var(--banner-paper);
-  background-image: url("/editorial/sage-grain.png");
-  background-size: 128px;
+  background-image: none;
   color: var(--banner-ink);
 }
-.phd-guide-card > a { border-radius: 0; }
+.phd-guide-card .guide-panel { border-radius: 0; }
 .phd-guide-card h2 { color: inherit; }
+
+.phd-guide-card .guide-panel { padding: clamp(1.25rem, 3vw, 2rem) clamp(1rem, 2.5vw, 1.65rem); }
+.phd-guide-card h2 { font-size: clamp(1.45rem, 2.8vw, 2rem); line-height: 1.2; text-wrap: balance; }
+.guide-panel > div { flex: 1; min-width: 0; }
+.phd-guide-card p { max-width: none; margin: .65rem 0 .85rem; }
+.phd-guide-card img { box-shadow: none; }
+@media (max-width: 560px) {
+  .phd-guide-card .guide-panel { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+  .phd-guide-card img { width: 80px; }
+}

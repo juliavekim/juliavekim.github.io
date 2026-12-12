@@ -86,6 +86,21 @@ jobs:
           echo "Hugo Cache Dir: $(hugo config | grep cachedir)"
           hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
 
+      - name: Include the static application guides in the sitemap
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          sitemap = Path("public/sitemap.xml")
+          url = "https://juliavekim.github.io/application-guides/"
+          xml = sitemap.read_text()
+          if url not in [node.text for node in ET.fromstring(xml).findall(".//{*}loc")]:
+              xml = xml.replace("</urlset>", f"<url><loc>{url}</loc></url></urlset>")
+              assert url in [node.text for node in ET.fromstring(xml).findall(".//{*}loc")]
+              sitemap.write_text(xml)
+          PYTHON
+
       - name: Generate Pagefind search index (if applicable)
         run: |
           # Check if site uses Pagefind search

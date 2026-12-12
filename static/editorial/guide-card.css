@@ -1,21 +1,29 @@
-.phd-guide-card{scroll-margin-top:6rem;margin:2rem 0}.phd-guide-card a{display:flex;align-items:center;gap:clamp(1rem,4vw,2.4rem);padding:clamp(1rem,3vw,2rem);border:1px solid #d9bdc8;border-radius:12px;color:inherit;text-decoration:none}.phd-guide-card img{width:clamp(70px,15vw,125px);height:auto;box-shadow:0 3px 12px #523d431c}.phd-guide-card h2{margin:0 0 .4rem}.phd-guide-card p{margin:.25rem 0}.phd-guide-card .more{color:var(--accent,#944c70);font-size:.9rem}.phd-guide-card a:is(:hover,:focus-visible){border-color:#a66a83}.intro .guide-bio-link {
-  width: fit-content;
-  max-width: 100%;
+.phd-guide-card{scroll-margin-top:6rem;margin:2rem 0}.phd-guide-card a{display:flex;align-items:center;gap:clamp(1rem,4vw,2.4rem);padding:clamp(1rem,3vw,2rem);border:1px solid #d9bdc8;border-radius:12px;color:inherit;text-decoration:none}.phd-guide-card img{width:clamp(70px,15vw,125px);height:auto;box-shadow:0 3px 12px #523d431c}.phd-guide-card h2{margin:0 0 .4rem}.phd-guide-card p{margin:.25rem 0}.phd-guide-card .more{color:var(--accent,#944c70);font-size:.9rem}.phd-guide-card a:is(:hover,:focus-visible){border-color:#a66a83}
+.intro .guide-bio-link {
+  --banner-paper: #dbe4ca;
+  --banner-ink: #253e31;
+  --sprig-width: clamp(3rem, 9vw, 6rem);
+  position: relative;
   box-sizing: border-box;
   margin: 1rem 0 0;
-  padding: .7em 1em;
-  border: 1px solid #dfc1ce;
-  border-radius: .6rem;
-  background: #fcf3f6;
-  color: #442e39;
+  padding: .85rem calc(var(--sprig-width) + .65rem) .85rem 1rem;
+  background: var(--banner-paper);
+  color: var(--banner-ink);
   font-size: .96em;
   line-height: 1.55;
+  overflow: hidden;
 }
-.guide-bio-link strong { font-weight: 700; }
-.intro .guide-bio-link a { color: #854260; }
+.guide-bio-link::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: var(--sprig-width);
+  pointer-events: none;
+  background: url("/editorial/olive-sprig.svg") right bottom / contain no-repeat;
+}
+.intro .guide-bio-link strong { color: inherit; font-weight: 700; }
+.intro .guide-bio-link a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
 [data-theme="dark"] .intro .guide-bio-link {
-  background: #342b32;
-  border-color: #674957;
-  color: #f5eaf0;
+  --banner-paper: #374d40;
+  --banner-ink: #f1f3df;
 }
-[data-theme="dark"] .intro .guide-bio-link a { color: #efb6d0; }

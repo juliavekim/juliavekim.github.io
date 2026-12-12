@@ -33,6 +33,7 @@ Object.assign(translations, {
   }
 });
 if(document.querySelector('main.guides')) Object.assign(translations, {
+  "I wrote all five statements, the Princeton outreach essay and both research proposals myself, without any AI assistance.": {"fr": "J’ai rédigé moi-même les cinq lettres, le texte sur la médiation scientifique pour Princeton et les deux projets de recherche, sans aucune aide de l’intelligence artificielle.", "tr": "Beş niyet mektubunu, Princeton için yazdığım ek yazıyı ve her iki araştırma önerisini de yapay zekâdan hiç yardım almadan kendim yazdım."},
   "← Services": {
     "fr": "← Services",
     "tr": "← Hizmetler"

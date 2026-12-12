@@ -1,5 +1,7 @@
 ---
 title: PhD application guides
-layout: guide-shop
 url: /application-guides/
+build:
+  render: link
+  list: always
 ---

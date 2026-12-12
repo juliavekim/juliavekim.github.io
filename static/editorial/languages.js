@@ -2,6 +2,194 @@
 const normalize=s=>s.replace(/\s+/g,' ').trim();
 const originalTitle=document.title;
 const originals=new WeakMap(), attributes=new WeakMap(), paragraphs=new WeakMap();
+Object.assign(translations, {
+  "How I got seven PhD offers": {
+    "fr": "Comment j’ai décroché sept admissions en doctorat",
+    "tr": "Yedi doktora programından nasıl kabul aldım?"
+  },
+  "Applying to MIT, Stanford, the Ivy League or Oxbridge? I’m sharing the five annotated statements and two research proposals behind my seven PhD offers. My writing guides show you what to highlight, what to cut and how to make your own research stand out.": {
+    "fr": "Vous postulez au MIT, à Stanford, dans l’Ivy League ou à Oxbridge ? Je partage les cinq lettres annotées et deux projets de recherche qui m’ont permis d’obtenir sept offres de doctorat. Mes guides de rédaction vous montrent quoi mettre en avant, quoi retirer et comment valoriser votre propre recherche.",
+    "tr": "MIT, Stanford, Ivy League, Oxford veya Cambridge’e mi başvuruyorsunuz? Kabul aldığım yedi doktora programına yazdığım beş niyet mektubunu ve iki araştırma önerisini paylaşıyorum. Rehberlerimde hangi ayrıntılara yer vereceğinizi ve araştırmanızı nasıl öne çıkarabileceğinizi anlatıyorum."
+  },
+  "Explore the guides and free previews": {
+    "fr": "Découvrez les guides et les aperçus gratuits",
+    "tr": "Rehberleri ve ücretsiz önizlemeleri keşfedin"
+  },
+  "Applying for a PhD?": {
+    "fr": "Vous préparez une candidature en doctorat ?",
+    "tr": "Doktora başvurusu mu yapıyorsunuz?"
+  },
+  "I’ve shared my statements and research proposals in": {
+    "fr": "J’ai partagé mes lettres et projets de recherche dans",
+    "tr": "Niyet mektuplarım ve araştırma önerilerim"
+  },
+  "my application guides ↓": {
+    "fr": "mes guides de candidature ↓",
+    "tr": "başvuru rehberlerimde ↓"
+  },
+  "Both guides are entirely in English.": {
+    "fr": "Les deux guides sont entièrement en anglais.",
+    "tr": "Her iki rehber de tamamen İngilizcedir."
+  }
+});
+if(document.querySelector('main.guides')) Object.assign(translations, {
+  "← Services": {
+    "fr": "← Services",
+    "tr": "← Hizmetler"
+  },
+  "How do you write a compelling application to a top PhD programme?": {
+    "fr": "Comment rédiger une candidature convaincante pour un programme de doctorat d’excellence ?",
+    "tr": "Seçkin bir doktora programına başvururken nasıl öne çıkabilirsiniz?"
+  },
+  "I received seven PhD offers. Here are the five annotated statements that got me into MIT, Stanford, Princeton, Yale and the University of Toronto, and the research proposals that got me accepted to Cambridge and Imperial College London.": {
+    "fr": "J’ai reçu sept offres de doctorat. Voici les cinq lettres de motivation annotées qui m’ont permis d’être admise au MIT, à Stanford, à Princeton, à Yale et à l’Université de Toronto, ainsi que les projets de recherche qui m’ont valu une admission à Cambridge et à Imperial College London.",
+    "tr": "Yedi doktora programından kabul aldım. MIT, Stanford, Princeton, Yale ve Toronto Üniversitesi’ne yaptığım başvurulardaki beş niyet mektubunu kendi notlarımla, Cambridge ve Imperial College London’dan kabul almamı sağlayan iki araştırma önerisini de ayrı bir rehberde paylaşıyorum."
+  },
+  "Both collections and their free previews are entirely in English.": {
+    "fr": "Les deux recueils et leurs aperçus gratuits sont entièrement en anglais.",
+    "tr": "Her iki rehber ve ücretsiz önizlemeleri tamamen İngilizcedir."
+  },
+  "How I Got Five PhD Offers: My Annotated Statements of Purpose": {
+    "fr": "Comment j’ai décroché cinq admissions en doctorat : mes lettres de motivation annotées",
+    "tr": "Beş doktora programından nasıl kabul aldım? Açıklamalı niyet mektuplarım"
+  },
+  "What helped me get five PhD offers, and how can you apply it to your own statement?": {
+    "fr": "Qu’est-ce qui m’a aidée à obtenir cinq offres de doctorat, et comment pouvez-vous l’appliquer à votre propre lettre ?",
+    "tr": "Beş doktora programından kabul almamda neler etkili oldu? Bu deneyimden kendi mektubunuzu yazarken nasıl yararlanabilirsiniz?"
+  },
+  "My annotations take you inside the essays that got me in. You’ll see how I chose which research to highlight, made my own contributions clear and explained why I wanted to work with specific professors.": {
+    "fr": "Mes annotations vous plongent au cœur des essais qui m’ont permis d’être admise. Vous verrez comment j’ai choisi les recherches à mettre en avant, clarifié mes propres contributions et expliqué pourquoi je souhaitais travailler avec certains professeurs.",
+    "tr": "Mektupların kenarına düştüğüm notlarda hangi araştırmaları neden öne çıkardığımı, kendi katkımı nasıl anlattığımı ve birlikte çalışmak istediğim hocaları nasıl seçtiğimi açıklıyorum."
+  },
+  "My": {
+    "fr": "Mon",
+    "tr": "Benim"
+  },
+  "one-page writing guide": {
+    "fr": "guide de rédaction d’une page",
+    "tr": "tek sayfalık yazım rehberim"
+  },
+  "gives you a paragraph-by-paragraph plan for a 750-word statement, with tips on how to open, what to leave out and how to make a convincing case for your place in the programme.": {
+    "fr": "vous propose un plan paragraphe par paragraphe pour une lettre de 750 mots, avec des conseils sur l’accroche, ce qu’il faut omettre et comment défendre de façon convaincante votre place dans le programme.",
+    "tr": "750 kelimelik bir niyet mektubunu paragraf paragraf planlamanıza yardımcı oluyor. Girişte nelerden söz edebileceğinizi, hangi ayrıntıları çıkarabileceğinizi ve programa neden uygun olduğunuzu nasıl anlatabileceğinizi ele alıyorum."
+  },
+  "Inside the 14-page collection": {
+    "fr": "Dans le recueil de 14 pages",
+    "tr": "14 sayfalık rehberin içeriği"
+  },
+  "MIT": {
+    "fr": "MIT",
+    "tr": "MIT"
+  },
+  ", Operations Research": {
+    "fr": ", recherche opérationnelle",
+    "tr": ", Yöneylem Araştırması"
+  },
+  "Stanford": {
+    "fr": "Stanford",
+    "tr": "Stanford"
+  },
+  ", Physics": {
+    "fr": ", physique",
+    "tr": ", Fizik"
+  },
+  "Princeton": {
+    "fr": "Princeton",
+    "tr": "Princeton"
+  },
+  ", Operations Research and Financial Engineering (ORFE), plus my separate essay on STEM outreach": {
+    "fr": ", recherche opérationnelle et ingénierie financière (ORFE), avec mon texte complémentaire sur la médiation scientifique",
+    "tr": ", Yöneylem Araştırması ve Finans Mühendisliği (ORFE) ve STEM alanındaki sosyal sorumluluk çalışmalarım üzerine ek yazım"
+  },
+  "Yale": {
+    "fr": "Yale",
+    "tr": "Yale"
+  },
+  ", Statistics and Data Science": {
+    "fr": ", statistique et science des données",
+    "tr": ", İstatistik ve Veri Bilimi"
+  },
+  "University of Toronto": {
+    "fr": "Université de Toronto",
+    "tr": "Toronto Üniversitesi"
+  },
+  ", Industrial Engineering": {
+    "fr": ", génie industriel",
+    "tr": ", Endüstri Mühendisliği"
+  },
+  "My margin notes": {
+    "fr": "Mes notes en marge",
+    "tr": "Kenar notlarım"
+  },
+  "explain why I chose particular research examples, where I made my contribution clear, and how I connected my interests to faculty in each department.": {
+    "fr": "expliquent pourquoi j’ai choisi certains exemples de recherche, où j’ai clarifié ma contribution, et comment j’ai relié mes intérêts aux membres du corps professoral de chaque département.",
+    "tr": "belirli araştırma örneklerini neden seçtiğimi, katkımı nerede netleştirdiğimi ve ilgi alanlarımı her bölümdeki öğretim üyeleriyle nasıl ilişkilendirdiğimi açıklıyor."
+  },
+  "Writing your PhD statement": {
+    "fr": "Rédiger votre lettre de motivation pour le doctorat",
+    "tr": "Doktora niyet mektubu nasıl yazılır?"
+  },
+  "closes the collection with a one-page outline for a 750-word draft, including how much room to give your research experience, proposed direction and reasons for applying.": {
+    "fr": "clôture le recueil avec un plan d’une page pour un brouillon de 750 mots, incluant la place à accorder à votre expérience de recherche, à votre projet et à vos motivations pour postuler.",
+    "tr": "başlıklı son bölümde, 750 kelimelik bir mektupta araştırma deneyiminize, hedeflerinize ve başvuru nedenlerinize ne kadar yer ayırabileceğinizi gösteriyorum."
+  },
+  "Purchase US$59": {
+    "fr": "Acheter (59 $ US)",
+    "tr": "Satın al (59 USD)"
+  },
+  "Free preview": {
+    "fr": "Aperçu gratuit",
+    "tr": "Ücretsiz önizleme"
+  },
+  "Drafting a research proposal": {
+    "fr": "Rédiger un projet de recherche",
+    "tr": "Araştırma önerisi nasıl hazırlanır?"
+  },
+  "How do you convince a supervisor that your research idea is worth pursuing?": {
+    "fr": "Comment convaincre un directeur de thèse que votre idée de recherche mérite d’être poursuivie ?",
+    "tr": "Bir danışmanı araştırma fikrinizin değerli olduğuna nasıl ikna edersiniz?"
+  },
+  "I’m sharing the proposals that earned me PhD offers from Cambridge Engineering and Imperial College London’s CDT in Data Intensive Science.": {
+    "fr": "Je partage ici les projets qui m’ont valu des offres de doctorat à Cambridge Engineering et au CDT in Data Intensive Science d’Imperial College London.",
+    "tr": "Cambridge Üniversitesi Mühendislik Bölümü ve Imperial College London’ın Data Intensive Science doktora programından kabul almamı sağlayan araştırma önerilerimi paylaşıyorum."
+  },
+  "Alongside both successful proposals, my": {
+    "fr": "En complément des deux projets, mon",
+    "tr": "İki öneriye eşlik eden"
+  },
+  "offers practical tips for turning a broad interest into a focused question, explaining why your approach will work and showing what you can realistically achieve during a PhD.": {
+    "fr": "propose des conseils pratiques pour transformer un intérêt général en une question ciblée, expliquer pourquoi votre approche est pertinente et montrer ce que vous pouvez raisonnablement accomplir pendant un doctorat.",
+    "tr": "ilgi duyduğunuz bir konuyu nasıl somut bir araştırma sorusuna dönüştürebileceğinizi, yönteminizi nasıl gerekçelendirebileceğinizi ve doktora süresince ulaşılabilir hedefleri nasıl belirleyebileceğinizi anlatıyor."
+  },
+  "Purchase US$19": {
+    "fr": "Acheter (19 $ US)",
+    "tr": "Satın al (19 USD)"
+  },
+  "Made with 🩷 by Julia Kim": {
+    "fr": "Réalisé avec 🩷 par Julia Kim",
+    "tr": "🩷 ile hazırlandı, Julia Kim"
+  },
+  "(Updated Nov 2026)": {
+    "fr": "(Mis à jour en nov. 2026)",
+    "tr": "(Güncellendi Kasım 2026)"
+  },
+  "julia225 [at] mit [dot] edu": {
+    "fr": "julia225 [at] mit [dot] edu",
+    "tr": "julia225 [at] mit [dot] edu"
+  },
+  "Back to top": {
+    "fr": "Retour en haut de page",
+    "tr": "Başa dön"
+  },
+  "PhD Application Guides: Successful Statements of Purpose & UK Research Proposals | Julia Kim": {
+    "fr": "Guides de candidature au doctorat : lettres de motivation réussies & projets de recherche au Royaume-Uni | Julia Kim",
+    "tr": "Doktora Başvuru Rehberleri: Başarılı Niyet Mektupları & Birleşik Krallık Araştırma Önerileri | Julia Kim"
+  },
+  "Preview Drafting a Research Proposal": {
+    "fr": "Aperçu du guide de rédaction d’un projet de recherche",
+    "tr": "Araştırma önerisi rehberinin önizlemesi"
+  }
+});
 let language='en';try{language=localStorage.getItem('site-language')||'en'}catch{}
 if(!['en','fr','tr'].includes(language))language='en';
 const lookup=s=>translations[normalize(s)]?.[language];

@@ -43,7 +43,7 @@
 .phd-guide-card h2 { color: inherit; }
 
 .phd-guide-card .guide-panel { padding: clamp(1.25rem, 3vw, 2rem) clamp(1rem, 2.5vw, 1.65rem); }
-.phd-guide-card h2 { font-size: clamp(1.45rem, 2.8vw, 2rem); line-height: 1.2; text-wrap: balance; }
+.phd-guide-card h2 { font-size: clamp(1.45rem, 2.8vw, 2rem); line-height: 1.2; text-wrap: wrap; max-width: none; text-align: start; }
 .guide-panel > div { flex: 1; min-width: 0; }
 .phd-guide-card p { max-width: none; margin: .65rem 0 .85rem; }
 .phd-guide-card img { box-shadow: none; }

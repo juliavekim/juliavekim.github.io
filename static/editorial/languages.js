@@ -3,7 +3,7 @@ const normalize=s=>s.replace(/\s+/g,' ').trim();
 const originalTitle=document.title;
 const originals=new WeakMap(), attributes=new WeakMap(), paragraphs=new WeakMap();
 Object.assign(translations, {
-  "How I got seven PhD offers": {
+  "How I Got Seven PhD Offers": {
     "fr": "Comment j’ai décroché sept admissions en doctorat",
     "tr": "Yedi doktora programından nasıl kabul aldım?"
   },
@@ -50,13 +50,13 @@ if(document.querySelector('main.guides')) Object.assign(translations, {
     "fr": "Les deux recueils et leurs aperçus gratuits sont entièrement en anglais.",
     "tr": "Her iki rehber ve ücretsiz önizlemeleri tamamen İngilizcedir."
   },
-  "How I Got Five PhD Offers: My Annotated Statements of Purpose": {
-    "fr": "Comment j’ai décroché cinq admissions en doctorat : mes lettres de motivation annotées",
-    "tr": "Beş doktora programından nasıl kabul aldım? Açıklamalı niyet mektuplarım"
+  "How I Got Seven PhD Offers: My Annotated Statements of Purpose for MIT, Stanford, Princeton, Yale and Toronto": {
+    "fr": "Comment j’ai obtenu sept admissions en doctorat : mes lettres de motivation annotées pour le MIT, Stanford, Princeton, Yale et Toronto",
+    "tr": "Yedi doktora programından nasıl kabul aldım? MIT, Stanford, Princeton, Yale ve Toronto için açıklamalı niyet mektuplarım"
   },
-  "What helped me get five PhD offers, and how can you apply it to your own statement?": {
-    "fr": "Qu’est-ce qui m’a aidée à obtenir cinq offres de doctorat, et comment pouvez-vous l’appliquer à votre propre lettre ?",
-    "tr": "Beş doktora programından kabul almamda neler etkili oldu? Bu deneyimden kendi mektubunuzu yazarken nasıl yararlanabilirsiniz?"
+  "How did I turn my research experience into seven PhD offers?": {
+    "fr": "Comment ai-je mis en valeur mon expérience de recherche pour obtenir sept admissions en doctorat ?",
+    "tr": "Araştırma deneyimimi nasıl anlatarak yedi doktora programından kabul aldım?"
   },
   "My annotations take you inside the essays that got me in. You’ll see how I chose which research to highlight, made my own contributions clear and explained why I wanted to work with specific professors.": {
     "fr": "Mes annotations vous plongent au cœur des essais qui m’ont permis d’être admise. Vous verrez comment j’ai choisi les recherches à mettre en avant, clarifié mes propres contributions et expliqué pourquoi je souhaitais travailler avec certains professeurs.",

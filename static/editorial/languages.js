@@ -19,13 +19,13 @@ Object.assign(translations, {
     "fr": "Vous préparez une candidature en doctorat ?",
     "tr": "Doktora başvurusu mu yapıyorsunuz?"
   },
-  "I’ve shared my statements and research proposals in": {
-    "fr": "J’ai partagé mes lettres et projets de recherche dans",
-    "tr": "Niyet mektuplarım ve araştırma önerilerim"
+  "I’ve shared my statements and research proposals.": {
+    "fr": "J’ai partagé mes lettres et mes projets de recherche.",
+    "tr": "Niyet mektuplarımı ve araştırma önerilerimi paylaştım."
   },
-  "my application guides ↓": {
-    "fr": "mes guides de candidature ↓",
-    "tr": "başvuru rehberlerimde ↓"
+  "Explore my application guides": {
+    "fr": "Découvrir mes guides de candidature",
+    "tr": "Başvuru rehberlerimi inceleyin"
   },
   "Both guides are entirely in English.": {
     "fr": "Les deux guides sont entièrement en anglais.",

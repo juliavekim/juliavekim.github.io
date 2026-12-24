@@ -7,7 +7,8 @@
   border: 1px solid currentColor;
   border-radius: 5px;
   color: var(--banner-ink);
-  font: 400 .86rem/1.4 ui-monospace, Menlo, monospace;
+  font: 400 .86rem/1.4 'Lettera', Menlo, 'Courier New', monospace;
+  letter-spacing: .02em;
   text-decoration: none;
   background: transparent;
 }

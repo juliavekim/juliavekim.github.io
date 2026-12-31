@@ -1,9 +1,15 @@
+.service-detail.artwork-led { padding-bottom: 0; }
+.service-detail.artwork-led + .footer {
+  margin-top: 0;
+  padding-top: clamp(24px, 5vw, 40px);
+}
+
 .artwork-led .service-gallery {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(24px, 5vw, 64px);
-  margin: 24px 0 48px;
+  margin: 24px 0 0;
 }
 .service-detail.artwork-led .service-artwork,
 .service-detail.artwork-led .service-detail-copy {

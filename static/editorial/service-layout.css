@@ -1,0 +1,74 @@
+.artwork-led .service-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  margin: 24px 0 48px;
+}
+.service-detail.artwork-led .service-artwork,
+.service-detail.artwork-led .service-detail-copy {
+  grid-area: auto;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  transform: none;
+}
+.service-detail.artwork-led .service-artwork > a {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  margin: 0;
+  background: #f1eeea;
+}
+[data-theme="dark"] .artwork-led .service-artwork > a { background: #262422; }
+.service-detail.artwork-led .service-artwork img {
+  width: auto;
+  height: 87%;
+  max-height: none;
+  max-width: 94%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
+.service-detail.artwork-led .service-artwork {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: .5rem;
+}
+.artwork-led .service-artwork > a { grid-column: 1 / -1; }
+.artwork-led .service-artwork figcaption {
+  margin: .5rem 0;
+  max-width: none;
+  text-align: left;
+}
+.artwork-led .service-artwork .art-sound {
+  position: static;
+  gap: 2px;
+  margin: 0;
+}
+.artwork-led .art-sound :is(button, summary) {
+  justify-content: center;
+  width: 32px;
+  min-height: 36px;
+}
+.artwork-led .art-sound button span { display: none; }
+.artwork-led .art-sound-credit { inset-inline: auto 0; }
+.artwork-led .service-detail-copy .service-title-row { margin: 0 0 1.15rem; }
+.artwork-led .service-detail-copy h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.artwork-led .service-detail-copy p { font-size: 1rem; line-height: 1.65; }
+.service-teaching .service-compact-roles { margin-top: 1.25rem; }
+.service-teaching .service-compact-roles > li { margin-bottom: .65rem; }
+.service-teaching .service-compact-roles time { display: block; white-space: normal; }
+.artwork-led .lesson-details { line-height: 1.75; }
+@media (max-width: 760px) {
+  .service-detail.artwork-led .service-gallery { grid-template-columns: 1fr; gap: 24px; margin-top: 0; }
+  .service-detail.artwork-led .service-artwork > a {
+    width: 100vw;
+    max-width: none;
+    margin-inline: calc((100% - 100vw) / 2);
+    aspect-ratio: 1.12;
+  }
+}

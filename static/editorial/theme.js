@@ -19,20 +19,6 @@
     render();
   }
 
-  let activeTransition;
   render();
-  button.addEventListener('click', () => {
-    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      toggle();
-      return;
-    }
-    root.classList.add('theme-wipe');
-    const transition = document.startViewTransition(toggle);
-    activeTransition = transition;
-    transition.finished.finally(() => {
-      if (activeTransition !== transition) return;
-      root.classList.remove('theme-wipe');
-      activeTransition = null;
-    });
-  });
+  button.addEventListener('click', toggle);
 })();

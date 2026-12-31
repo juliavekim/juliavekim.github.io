@@ -482,31 +482,3 @@ body .service-detail .art-source {
 [data-theme="dark"] .footer .contact-links > .coffee-chat { color: #a3cdb9; }
 
 .footer .contact-links > a > svg { vertical-align: -.2em; margin-inline-end: .45em; }
-
-@media (prefers-reduced-motion: no-preference) {
-  :root.theme-wipe::view-transition { background: #000; }
-  :root.theme-wipe::view-transition-old(root),
-  :root.theme-wipe::view-transition-new(root) {
-    mask: url('/editorial/ink-sweep.svg?v=loop2') center top / 100% 11400% no-repeat;
-    mix-blend-mode: normal;
-  }
-  :root.theme-wipe::view-transition-old(root) {
-    animation: ink-cover 940ms steps(56, end) both;
-  }
-  :root.theme-wipe::view-transition-new(root) {
-    animation: ink-reveal 940ms 940ms steps(56, end) both;
-  }
-}
-/* Each half of the strip follows a different end of the same brushstroke. */
-@keyframes ink-cover {
-  from { mask-position: center top; }
-  to { mask-position: center 49.557522%; }
-}
-@keyframes ink-reveal {
-  from { mask-position: center 50.442478%; }
-  to { mask-position: center bottom; }
-}
-@media (prefers-reduced-motion: reduce) {
-  :root::view-transition-group(*), :root::view-transition-old(*),
-  :root::view-transition-new(*) { animation-duration: 0s; }
-}

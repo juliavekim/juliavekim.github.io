@@ -37,7 +37,7 @@ for i,(folder,slug) in enumerate(projects):
  topics=''.join('<span class="topic-'+str(j%4)+'">'+html.escape(t)+'</span>' for j,t in enumerate(data.get('tags',[])))
  topic_list=f'<div class="topic-list" aria-label="Research topics">{topics}</div>'
  # Abstract first; footage and all attachments follow together.
- body=f'''<main id="main" class="project-page compact-publication"><a class="back-research" href="/#research">← Research highlights</a><header class="project-heading">{meta}<h1>{title}</h1>{authors}{topic_list}</header><section id="abstract" class="project-overview"><h2>Abstract</h2>{abstract}</section><div class="project-materials"><figure class="project detail-figure">{media}{credit[0] if credit else ''}</figure><div class="attachment-links">{links}</div></div></main>'''
+ body=f'''<main id="main" class="project-page compact-publication"><header class="project-heading">{meta}<h1>{title}</h1>{authors}{topic_list}</header><section id="abstract" class="project-overview"><h2>Abstract</h2>{abstract}</section><div class="project-materials"><figure class="project detail-figure">{media}{credit[0] if credit else ''}</figure><div class="attachment-links">{links}</div></div></main>'''
 
 
  if i==0:

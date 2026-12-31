@@ -42,13 +42,14 @@
 .service-email-dialog .email-address {
   font: 16px/1.6 ui-monospace, monospace; user-select: all; overflow-wrap: anywhere;
 }
+:root { --service-button-radius: 8px; }
 .service-email-dialog .email-actions {
   display: flex; align-items: stretch; flex-wrap: wrap; gap: .75rem; margin-top: 24px;
 }
 .service-email-dialog .email-actions > * {
   display: inline-flex; justify-content: center; align-items: center;
   flex: 1 1 130px; width: auto; height: auto; min-height: 48px;
-  border: 2px solid var(--ink); border-radius: 999px; padding: .65rem .85rem;
+  border: 2px solid var(--ink); border-radius: var(--service-button-radius); padding: .65rem .85rem;
   font: 600 14px/1.3 'Open Sans', sans-serif; text-align: center;
   text-decoration: none; white-space: normal; cursor: pointer;
 }

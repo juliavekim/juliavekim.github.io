@@ -44,3 +44,12 @@
     });
   });
 })();
+
+// A direct visit has no outgoing document to animate.
+window.addEventListener('pagereveal', event => {
+  if (event.viewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (performance.getEntriesByType('navigation')[0]?.type !== 'navigate') return;
+  const root = document.documentElement;
+  root.classList.add('ink-arrival');
+  setTimeout(() => root.classList.remove('ink-arrival'), 1000);
+});

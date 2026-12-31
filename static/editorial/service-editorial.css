@@ -91,3 +91,11 @@ body.service-editorial-page {
     font-size: clamp(2rem, 8vw, 3rem);
   }
 }
+
+.service-editorial-page .service-artwork > .art-playful {
+  overflow: hidden;
+}
+.artwork-effects-layer {
+  position: absolute;
+  pointer-events: none;
+}

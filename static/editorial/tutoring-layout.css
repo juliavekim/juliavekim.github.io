@@ -1,0 +1,68 @@
+.tutoring-page .wrap { max-width: none; padding-inline: 0; }
+.tutoring-page .wrap > :is(header, .footer) {
+  width: calc(100% - 44px);
+  max-width: 976px;
+  margin-inline: auto;
+}
+.tutoring-page .wrap > header { margin-bottom: 0; }
+.tutoring-page .service-detail.artwork-led {
+  --tutoring-panel: #f5f2ed;
+  max-width: none;
+}
+[data-theme="dark"] .tutoring-page .service-detail.artwork-led {
+  --tutoring-panel: #282522;
+}
+.tutoring-page .service-detail.artwork-led .service-gallery {
+  grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  align-items: stretch;
+  gap: 0;
+  margin-top: 0;
+  background: var(--tutoring-panel);
+}
+.tutoring-page .service-detail.artwork-led .service-artwork {
+  grid-template-rows: minmax(0, 1fr) auto;
+  align-items: stretch;
+}
+.tutoring-page .service-detail.artwork-led .service-artwork > a {
+  position: relative;
+  width: 100%;
+  min-height: clamp(565px, 49vw, 805px);
+  aspect-ratio: auto;
+}
+.tutoring-page .service-detail.artwork-led .service-artwork img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 34%;
+}
+.tutoring-page .service-detail.artwork-led .service-artwork figcaption {
+  padding-inline-start: clamp(16px, 3vw, 45px);
+  white-space: normal;
+}
+.tutoring-page .service-artwork .art-sound { margin-inline-end: 12px; }
+.tutoring-page .service-detail.artwork-led .service-detail-copy {
+  align-self: center;
+  padding: clamp(28px, 4vw, 72px);
+}
+.tutoring-page .lesson-intro .tutoring-headline {
+  font-size: clamp(2rem, 3.55vw, 4.5rem);
+}
+.tutoring-page .service-detail-copy .lesson-details p a {
+  color: var(--accent);
+}
+@media (max-width: 760px) {
+  .tutoring-page .service-detail.artwork-led .service-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tutoring-page .service-detail.artwork-led .service-artwork > a {
+    min-height: 0;
+    aspect-ratio: 1.05;
+    margin-inline: 0;
+  }
+  .tutoring-page .lesson-intro .tutoring-headline {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+}

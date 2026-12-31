@@ -482,3 +482,17 @@ body .service-detail .art-source {
 [data-theme="dark"] .footer .contact-links > .coffee-chat { color: #a3cdb9; }
 
 .footer .contact-links > a > svg { vertical-align: -.2em; margin-inline-end: .45em; }
+
+/* Reveal the new theme from the toggle while the old page stays in place. */
+:root.theme-wipe::view-transition-old(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+:root.theme-wipe::view-transition-new(root) {
+  animation: theme-wipe 440ms cubic-bezier(.3,0,.2,1) both;
+  mix-blend-mode: normal;
+}
+@keyframes theme-wipe {
+  from { clip-path: circle(0 at var(--wipe-origin)); }
+  to { clip-path: circle(var(--wipe-radius) at var(--wipe-origin)); }
+}

@@ -496,3 +496,34 @@ body .service-detail .art-source {
   from { clip-path: circle(0 at var(--wipe-origin)); }
   to { clip-path: circle(var(--wipe-radius) at var(--wipe-origin)); }
 }
+
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.theme-wipe)::view-transition { background: #111; }
+  :root:not(.theme-wipe)::view-transition-old(root),
+  :root:not(.theme-wipe)::view-transition-new(root),
+  :root.ink-arrival::before {
+    mask: url('/editorial/ink-sweep.svg') center bottom / 100% 2500% no-repeat;
+    mix-blend-mode: normal;
+    animation: ink-frames 300ms steps(24, end) both;
+  }
+  :root:not(.theme-wipe)::view-transition-old(root) { animation-direction: reverse; }
+  :root:not(.theme-wipe)::view-transition-new(root) { animation-delay: 245ms; }
+  :root.ink-arrival::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #111;
+    pointer-events: none;
+    animation-direction: reverse;
+  }
+}
+@keyframes ink-frames {
+  from { mask-position: center top; }
+  to { mask-position: center bottom; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root::view-transition-group(*), :root::view-transition-old(*),
+  :root::view-transition-new(*) { animation-duration: 0s; }
+}

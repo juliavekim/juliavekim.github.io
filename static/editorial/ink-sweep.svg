@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2500" preserveAspectRatio="none">
+  <defs>
+    <path id="stroke" d="M-24 3 C10 4 136 -10 105 18 S-32 39 -3 48 S136 35 106 66 S-35 71 -3 85 S84 94 123 104" pathLength="100" fill="none" stroke="white" stroke-linecap="round"/>
+    <clipPath id="frame"><rect width="100" height="100"/></clipPath>
+  </defs>
+  <g transform="translate(0 100)" clip-path="url(#frame)"><use href="#stroke" stroke-width="14.17" stroke-dasharray="4.17 110"/></g>
+  <g transform="translate(0 200)" clip-path="url(#frame)"><use href="#stroke" stroke-width="16.33" stroke-dasharray="8.33 110"/></g>
+  <g transform="translate(0 300)" clip-path="url(#frame)"><use href="#stroke" stroke-width="18.50" stroke-dasharray="12.50 110"/></g>
+  <g transform="translate(0 400)" clip-path="url(#frame)"><use href="#stroke" stroke-width="20.67" stroke-dasharray="16.67 110"/></g>
+  <g transform="translate(0 500)" clip-path="url(#frame)"><use href="#stroke" stroke-width="22.83" stroke-dasharray="20.83 110"/></g>
+  <g transform="translate(0 600)" clip-path="url(#frame)"><use href="#stroke" stroke-width="25.00" stroke-dasharray="25.00 110"/></g>
+  <g transform="translate(0 700)" clip-path="url(#frame)"><use href="#stroke" stroke-width="27.17" stroke-dasharray="29.17 110"/></g>
+  <g transform="translate(0 800)" clip-path="url(#frame)"><use href="#stroke" stroke-width="29.33" stroke-dasharray="33.33 110"/></g>
+  <g transform="translate(0 900)" clip-path="url(#frame)"><use href="#stroke" stroke-width="31.50" stroke-dasharray="37.50 110"/></g>
+  <g transform="translate(0 1000)" clip-path="url(#frame)"><use href="#stroke" stroke-width="33.67" stroke-dasharray="41.67 110"/></g>
+  <g transform="translate(0 1100)" clip-path="url(#frame)"><use href="#stroke" stroke-width="35.83" stroke-dasharray="45.83 110"/></g>
+  <g transform="translate(0 1200)" clip-path="url(#frame)"><use href="#stroke" stroke-width="38.00" stroke-dasharray="50.00 110"/></g>
+  <g transform="translate(0 1300)" clip-path="url(#frame)"><use href="#stroke" stroke-width="40.17" stroke-dasharray="54.17 110"/></g>
+  <g transform="translate(0 1400)" clip-path="url(#frame)"><use href="#stroke" stroke-width="42.33" stroke-dasharray="58.33 110"/></g>
+  <g transform="translate(0 1500)" clip-path="url(#frame)"><use href="#stroke" stroke-width="44.50" stroke-dasharray="62.50 110"/></g>
+  <g transform="translate(0 1600)" clip-path="url(#frame)"><use href="#stroke" stroke-width="46.67" stroke-dasharray="66.67 110"/></g>
+  <g transform="translate(0 1700)" clip-path="url(#frame)"><use href="#stroke" stroke-width="48.83" stroke-dasharray="70.83 110"/></g>
+  <g transform="translate(0 1800)" clip-path="url(#frame)"><use href="#stroke" stroke-width="51.00" stroke-dasharray="75.00 110"/></g>
+  <g transform="translate(0 1900)" clip-path="url(#frame)"><use href="#stroke" stroke-width="53.17" stroke-dasharray="79.17 110"/></g>
+  <g transform="translate(0 2000)" clip-path="url(#frame)"><use href="#stroke" stroke-width="55.33" stroke-dasharray="83.33 110"/></g>
+  <g transform="translate(0 2100)" clip-path="url(#frame)"><use href="#stroke" stroke-width="57.50" stroke-dasharray="87.50 110"/></g>
+  <g transform="translate(0 2200)" clip-path="url(#frame)"><use href="#stroke" stroke-width="59.67" stroke-dasharray="91.67 110"/></g>
+  <g transform="translate(0 2300)" clip-path="url(#frame)"><use href="#stroke" stroke-width="61.83" stroke-dasharray="95.83 110"/></g>
+  <g transform="translate(0 2400)" clip-path="url(#frame)"><use href="#stroke" stroke-width="64.00" stroke-dasharray="100.00 110"/></g>
+</svg>

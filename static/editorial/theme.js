@@ -51,5 +51,5 @@ window.addEventListener('pagereveal', event => {
   if (performance.getEntriesByType('navigation')[0]?.type !== 'navigate') return;
   const root = document.documentElement;
   root.classList.add('ink-arrival');
-  setTimeout(() => root.classList.remove('ink-arrival'), 350);
+  setTimeout(() => root.classList.remove('ink-arrival'), 1000);
 });

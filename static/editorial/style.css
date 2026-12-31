@@ -499,28 +499,36 @@ body .service-detail .art-source {
 
 @view-transition { navigation: auto; }
 @media (prefers-reduced-motion: no-preference) {
-  :root:not(.theme-wipe)::view-transition { background: #111; }
+  :root:not(.theme-wipe)::view-transition { background: #000; }
   :root:not(.theme-wipe)::view-transition-old(root),
   :root:not(.theme-wipe)::view-transition-new(root),
   :root.ink-arrival::before {
-    mask: url('/editorial/ink-sweep.svg') center bottom / 100% 2500% no-repeat;
+    mask: url('/editorial/ink-sweep.svg?v=loop2') center top / 100% 11400% no-repeat;
     mix-blend-mode: normal;
-    animation: ink-frames 300ms steps(24, end) both;
   }
-  :root:not(.theme-wipe)::view-transition-old(root) { animation-direction: reverse; }
-  :root:not(.theme-wipe)::view-transition-new(root) { animation-delay: 245ms; }
+  :root:not(.theme-wipe)::view-transition-old(root) {
+    animation: ink-cover 940ms steps(56, end) both;
+  }
+  :root:not(.theme-wipe)::view-transition-new(root) {
+    animation: ink-reveal 940ms 940ms steps(56, end) both;
+  }
   :root.ink-arrival::before {
     content: '';
     position: fixed;
     inset: 0;
     z-index: 9999;
-    background: #111;
+    background: #000;
     pointer-events: none;
-    animation-direction: reverse;
+    animation: ink-cover 940ms steps(56, end) both;
   }
 }
-@keyframes ink-frames {
+/* Each half of the strip follows a different end of the same brushstroke. */
+@keyframes ink-cover {
   from { mask-position: center top; }
+  to { mask-position: center 49.557522%; }
+}
+@keyframes ink-reveal {
+  from { mask-position: center 50.442478%; }
   to { mask-position: center bottom; }
 }
 @media (prefers-reduced-motion: reduce) {

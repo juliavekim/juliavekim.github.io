@@ -482,3 +482,15 @@ body .service-detail .art-source {
 [data-theme="dark"] .footer .contact-links > .coffee-chat { color: #a3cdb9; }
 
 .footer .contact-links > a > svg { vertical-align: -.2em; margin-inline-end: .45em; }
+
+/* Shared outline and corner dimensions for primary page actions. */
+:root {
+  --action-button-radius: 8px;
+  --action-button-border-width: 2px;
+}
+.research-more,
+.research-more:hover,
+.research-more:focus-visible {
+  border: var(--action-button-border-width) solid currentColor;
+  border-radius: var(--action-button-radius);
+}

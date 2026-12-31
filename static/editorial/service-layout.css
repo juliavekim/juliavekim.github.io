@@ -52,14 +52,15 @@
 }
 .artwork-led .service-artwork .art-sound {
   position: static;
-  gap: 2px;
+  gap: 0;
   margin: 0;
 }
 .artwork-led .art-sound :is(button, summary) {
-  justify-content: center;
   width: 32px;
   min-height: 36px;
 }
+.artwork-led .art-sound button { justify-content: flex-end; padding-inline-end: 2px; }
+.artwork-led .art-sound summary { justify-content: flex-start; padding-inline-start: 2px; }
 .artwork-led .art-sound button span { display: none; }
 .artwork-led .art-sound-credit { inset-inline: auto 0; }
 .artwork-led .service-detail-copy .service-title-row { margin: 0 0 1.15rem; }
@@ -77,4 +78,14 @@
     margin-inline: calc((100% - 100vw) / 2);
     aspect-ratio: 1.12;
   }
+}
+
+.service-detail.artwork-led.service-outreach .service-artwork > a { position: relative; }
+.service-detail.artwork-led.service-outreach .service-artwork img {
+  position: absolute;
+  inset: 0;
+  width: 94%;
+  height: 87%;
+  margin: auto;
+  object-position: center;
 }

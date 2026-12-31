@@ -1,5 +1,5 @@
 (()=>{
-const slug=location.pathname.split('/').filter(Boolean).pop();
+const slug=document.querySelector('.service-artwork')?.dataset.artwork || location.pathname.split('/').filter(Boolean).pop();
 const tracks={
  tutoring:{titles:['Garden birds','Oiseaux du jardin','Bahçe kuşları'],title:'Birds singing in garden',artist:'ezwa',source:'https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg',license:'Public domain',licenseURL:'https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg',duration:45},
  teaching:{titles:['Satie — Gymnopédie No. 1','Satie — Gymnopédie nº 1','Satie — Gymnopédie No. 1'],title:'Gymnopédie No. 1 — Erik Satie',artist:'Robin Alciatore / Musopen',source:'https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg',license:'Public domain',licenseURL:'https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg',duration:60},

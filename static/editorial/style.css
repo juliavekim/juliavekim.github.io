@@ -483,43 +483,18 @@ body .service-detail .art-source {
 
 .footer .contact-links > a > svg { vertical-align: -.2em; margin-inline-end: .45em; }
 
-/* Reveal the new theme from the toggle while the old page stays in place. */
-:root.theme-wipe::view-transition-old(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}
-:root.theme-wipe::view-transition-new(root) {
-  animation: theme-wipe 440ms cubic-bezier(.3,0,.2,1) both;
-  mix-blend-mode: normal;
-}
-@keyframes theme-wipe {
-  from { clip-path: circle(0 at var(--wipe-origin)); }
-  to { clip-path: circle(var(--wipe-radius) at var(--wipe-origin)); }
-}
-
-@view-transition { navigation: auto; }
 @media (prefers-reduced-motion: no-preference) {
-  :root:not(.theme-wipe)::view-transition { background: #000; }
-  :root:not(.theme-wipe)::view-transition-old(root),
-  :root:not(.theme-wipe)::view-transition-new(root),
-  :root.ink-arrival::before {
+  :root.theme-wipe::view-transition { background: #000; }
+  :root.theme-wipe::view-transition-old(root),
+  :root.theme-wipe::view-transition-new(root) {
     mask: url('/editorial/ink-sweep.svg?v=loop2') center top / 100% 11400% no-repeat;
     mix-blend-mode: normal;
   }
-  :root:not(.theme-wipe)::view-transition-old(root) {
+  :root.theme-wipe::view-transition-old(root) {
     animation: ink-cover 940ms steps(56, end) both;
   }
-  :root:not(.theme-wipe)::view-transition-new(root) {
+  :root.theme-wipe::view-transition-new(root) {
     animation: ink-reveal 940ms 940ms steps(56, end) both;
-  }
-  :root.ink-arrival::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    background: #000;
-    pointer-events: none;
-    animation: ink-cover 940ms steps(56, end) both;
   }
 }
 /* Each half of the strip follows a different end of the same brushstroke. */

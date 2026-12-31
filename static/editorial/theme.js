@@ -26,30 +26,13 @@
       toggle();
       return;
     }
-    const rect = button.getBoundingClientRect();
-    const x = rect.left + rect.width / 2;
-    const y = rect.top + rect.height / 2;
-    const radius = Math.ceil(Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)));
-    root.style.setProperty('--wipe-origin', x + 'px ' + y + 'px');
-    root.style.setProperty('--wipe-radius', radius + 'px');
     root.classList.add('theme-wipe');
     const transition = document.startViewTransition(toggle);
     activeTransition = transition;
     transition.finished.finally(() => {
       if (activeTransition !== transition) return;
       root.classList.remove('theme-wipe');
-      root.style.removeProperty('--wipe-radius');
-      root.style.removeProperty('--wipe-origin');
       activeTransition = null;
     });
   });
 })();
-
-// A direct visit has no outgoing document to animate.
-window.addEventListener('pagereveal', event => {
-  if (event.viewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  if (performance.getEntriesByType('navigation')[0]?.type !== 'navigate') return;
-  const root = document.documentElement;
-  root.classList.add('ink-arrival');
-  setTimeout(() => root.classList.remove('ink-arrival'), 1000);
-});

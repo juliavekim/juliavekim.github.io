@@ -8,30 +8,26 @@
 .subject-lines li:hover .subject-label::after{transform:scaleX(1)}
 @media(prefers-reduced-motion:reduce){.subject-lines .subject-label::after{transition:none}}
 .service-detail-copy .subject-lines .topic-details{list-style:disc outside;padding:0 0 0 1.18em;margin:.18em 0 0}.service-detail-copy .subject-lines .topic-details>li{position:static;padding:0;margin:0;line-height:1.45}.topic-details>li::before{display:none}.subject-lines .topic-details>li::marker{color:#78736a;font-size:.8em}.topic-details strong{font-weight:600}.service-detail-copy .subject-lines .topic-details>li{font-weight:300;line-height:1.55}.subject-lines .topic-details strong{font-weight:500}
-.tutoring-booking { margin: 1.25rem 0; }
-.booking-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.tutoring-booking { margin: .85rem 0 1.35rem; }
+.booking-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
 .service-detail-copy .booking-actions a {
   display: inline-flex; align-items: center; justify-content: center;
-  box-sizing: border-box; min-height: 44px; padding: .5rem 1.2rem;
-  gap: .55rem; border: var(--action-button-border-width) solid var(--booking-ink); border-radius: var(--action-button-radius);
-  text-decoration: none; font: 600 .9375rem/1.35 'Open Sans', sans-serif;
+  box-sizing: border-box; min-height: 44px; padding: .45rem .8rem;
+  gap: .4rem; border: var(--action-button-border-width) solid var(--booking-ink); border-radius: var(--action-button-radius);
+  text-decoration: none; font: 600 .875rem/1.35 'Open Sans', sans-serif;
 }
-.booking-actions svg { width: 1.1rem; height: 1.1rem; flex: none; }
+.booking-actions svg { width: .95rem; height: .95rem; flex: none; }
 .booking-actions { --booking-ink: #191919; --booking-paper: #fff; }
 [data-theme="dark"] .booking-actions { --booking-ink: #f6f3f6; --booking-paper: #191919; }
 .service-detail-copy .booking-actions .booking-primary { background: var(--booking-ink); color: var(--booking-paper); }
 .service-detail-copy .booking-actions .booking-email { background: transparent; color: var(--booking-ink); }
 .service-detail-copy .booking-actions a:hover { box-shadow: 0 0 0 1px var(--booking-ink); }
-@media (max-width: 450px) { .service-detail-copy .booking-actions a { padding-inline: 1rem; } }
-
-
-.lesson-intro .tutoring-headline {font:400 clamp(2.1rem,5.9vw,3.5rem)/1.07 'Bitter',Georgia,serif;letter-spacing:-.05em}
-.lesson-intro .service-title-row {margin:0}
-.lesson-details > p:first-child {margin-top:0}
-@media(max-width:760px){
-
-  .lesson-intro .tutoring-headline {font-size:clamp(2.1rem,8vw,3rem)}
+.service-detail-copy .lesson-intro .tutoring-headline {
+  margin: 0;
+  font: 400 clamp(1.7rem, 3.7vw, 2.35rem)/1.14 'Bitter', Georgia, serif;
+  letter-spacing: -.035em;
 }
+.lesson-details > p:first-child { margin-top: 0; }
 #lesson-materials a{color:inherit;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}#lesson-materials a:hover,#lesson-materials a:focus-visible{text-decoration-thickness:2px}
 .subject-lines summary {display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:32px;cursor:pointer;list-style:none}
 .subject-lines summary::-webkit-details-marker {display:none}
